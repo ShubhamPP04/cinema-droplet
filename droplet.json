@@ -21,14 +21,14 @@
   ],
   "icon": "Tmdb.icon",
   "creator": {
-    "name": "Your name",
+    "name": "Shubham",
     "kind": "community",
-    "url": "https://example.com",
+    "url": "https://github.com/ShubhamPP04",
     "avatar": "Creator.png"
   },
   "source": {
-    "repository": "https://github.com/you/tmdb",
-    "commit": "",
+    "repository": "https://github.com/ShubhamPP04/cinema-droplet",
+    "commit": "199adcdcd9f5533c62e22ca4e51de4aa38545c2a",
     "license": "MIT"
   },
   "keywords": [
