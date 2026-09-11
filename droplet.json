@@ -1,0 +1,43 @@
+{
+  "id": "tmdb",
+  "name": "Cinema",
+  "version": "1.0.0",
+  "summary": "Trending, upcoming, now playing and digital releases",
+  "description": "Cinema puts the whole theatrical moment on Droppy's shelf: a poster wall of what is playing in your country, and a full browser \u2014 Trending, Upcoming, Now Playing and Latest on Digital, each with a Movies and a Series side.\n\nIt reads The Movie Database with your own TMDB credential, entered in the droplet's settings. Both a v3 API key and a v4 read access token work. Nothing is fetched until you add one, and the credential is only ever sent to TMDB.\n\nTap any poster for the full picture: backdrop, synopsis, rating, genres, cast and crew photos.",
+  "category": "Media",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.2.0"
+  },
+  "minAppVersion": "15.3.0",
+  "capabilities": [
+    "network-client",
+    "expanded-surface"
+  ],
+  "surfaces": [
+    "shelf-widget",
+    "settings-pane",
+    "expanded-surface"
+  ],
+  "icon": "Tmdb.icon",
+  "creator": {
+    "name": "Your name",
+    "kind": "community",
+    "url": "https://example.com",
+    "avatar": "Creator.png"
+  },
+  "source": {
+    "repository": "https://github.com/you/tmdb",
+    "commit": "",
+    "license": "MIT"
+  },
+  "keywords": [
+    "cinema",
+    "tmdb",
+    "movies",
+    "series",
+    "trending",
+    "now playing",
+    "posters"
+  ]
+}
