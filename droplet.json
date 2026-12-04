@@ -1,25 +1,25 @@
 {
-  "id": "tmdb",
-  "name": "Cinema",
+  "id": "theatre",
+  "name": "Theatre",
   "version": "1.0.0",
-  "summary": "Trending, upcoming, now playing and digital releases",
-  "description": "Cinema puts the whole theatrical moment on Droppy's shelf: a poster wall of what is playing in your country, and a full browser \u2014 Trending, Upcoming, Now Playing and Latest on Digital, each with a Movies and a Series side.\n\nIt reads The Movie Database with your own TMDB credential, entered in the droplet's settings. Both a v3 API key and a v4 read access token work. Nothing is fetched until you add one, and the credential is only ever sent to TMDB.\n\nTap any poster for the full picture: backdrop, synopsis, rating, genres, cast and crew photos.",
+  "summary": "What's in theatres now and what opens soon",
+  "description": "Theatre puts your country's cinemas on Droppy's shelf: a row of posters for the films showing now. Tap the card for the full browser, with two tabs, Now playing and Upcoming, listing theatrical releases only, so streaming premieres never appear.\n\nTap a poster for the film's page: when it opens in your country, its length, certificate, score, genres, director and cast, with its trailer and its TMDB page a click away. Tap anyone in the cast for their biography and every film they made.\n\nIn India, pick your city and every film's page gets District and BookMyShow buttons, with a link to every cinema in your city.\n\nPick the country in Theatre's settings, or let it follow your Mac's region. Theatre reads The Movie Database with your own free TMDB key, kept in your Keychain and only ever sent to TMDB. Nothing is fetched until you add one.",
   "category": "Media",
   "kit": {
     "abi": 1,
-    "minAPI": "1.2.0"
+    "minAPI": "1.30.0"
   },
-  "minAppVersion": "15.3.0",
+  "minAppVersion": "17.0.0",
   "capabilities": [
     "network-client",
     "expanded-surface"
   ],
   "surfaces": [
     "shelf-widget",
-    "settings-pane",
-    "expanded-surface"
+    "expanded-surface",
+    "settings-pane"
   ],
-  "icon": "Tmdb.icon",
+  "icon": "Theatre.icon",
   "creator": {
     "name": "Shubham Kumar",
     "kind": "community",
@@ -27,17 +27,16 @@
     "avatar": "Creator.png"
   },
   "source": {
-    "repository": "https://github.com/ShubhamPP04/cinema-droplet",
-    "commit": "199adcdcd9f5533c62e22ca4e51de4aa38545c2a",
+    "repository": "https://gitlab.com/droppyformac1/droplets/-/tree/main/droplets/theatre",
     "license": "MIT"
   },
   "keywords": [
-    "cinema",
-    "tmdb",
     "movies",
-    "series",
-    "trending",
+    "films",
+    "cinema",
+    "theatre",
     "now playing",
-    "posters"
+    "upcoming",
+    "tmdb"
   ]
 }

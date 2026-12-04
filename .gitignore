@@ -1,4 +1,6 @@
 .build/
 .swiftpm/
-*.xcodeproj
 .DS_Store
+shots/
+/*.icon
+/.droppykit/*.icon

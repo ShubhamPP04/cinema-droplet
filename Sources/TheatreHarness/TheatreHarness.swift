@@ -1,5 +1,5 @@
 //
-//  TmdbHarness.swift
+//  TheatreHarness.swift
 //
 //  Run with: droppykit run
 //
@@ -9,9 +9,9 @@
 
 import DroppyKit
 import DroppyKitHarness
-import Tmdb
+import Theatre
 
 @main
-struct TmdbHarness: DropletHarnessApp {
-    static func makeDroplet() -> any Droplet { TmdbDroplet() }
+struct TheatreHarness: DropletHarnessApp {
+    static func makeDroplet() -> any Droplet { TheatreDroplet() }
 }
